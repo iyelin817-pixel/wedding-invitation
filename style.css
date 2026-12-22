@@ -362,7 +362,7 @@ body.hero-revealed .delay-4 { transition-delay: 0.85s; }
    ========================================== */
 .dissolve {
   opacity: 0;
-  filter: blur(7px);
+  filter: blur(7px); padding-bottom:0;
   transform: translateY(20px) scale(0.985);
   transition: opacity 1.15s cubic-bezier(0.22, 1, 0.36, 1),
               filter 1.15s cubic-bezier(0.22, 1, 0.36, 1),
