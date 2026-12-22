@@ -1,17 +1,17 @@
 :root {
   /* 웜 그레이 베이스 + 채도감 있는 웜 브론즈·앰버 포인트 팔레트 */
- --bg-outer: #f4f4f4;       /* PC 바깥 따뜻한 오트밀 베이지 */
-  --bg-main: #fdfcf9;        /* 포근한 크림 화이트 */
-  --bg-tint: #f5f1ea;        /* 연한 리넨 베이지 섹션 */
-  --accent: #8c7e6f;         /* 메인 포인트: 모카 베이지 */
---accent-soft: #a6998a;    /* 소프트 모카 (축하 연락하기 버튼) */
-  --accent-dark: #444;    /* 딥 베이지 브라운 (강조 텍스트/호버) */
-  --text-main: #332f2a;      /* 부드러운 다크 브라운 본문 */
-  --text-sub: #777;       /* 보조 텍스트 */
-  --text-muted: #aba49a;     /* 연한 보조 텍스트 */
-  --line: #e8e2d9;           /* 구분선 */
-  --kakao-yellow: #f7e600;
-  --kakao-text: #3c1e1e;
+--bg-outer: #f3f1ed;
+  --bg-main: #fdfcfa;
+  --bg-tint: #efece7;
+  --accent: #8a7f72;
+--accent-soft: #a3988b;
+--accent-dark: #635a50;
+  --text-main: #24211e;
+  --text-sub: #6b665f;
+  --text-muted: #96918a;
+  --line: #e2ded8;
+    --kakao-yellow: #f4f4f4;
+    --kakao-text: #1e1e1e;
   --font-kr: 'Gowun Batang', serif;
   --font-en: 'Cinzel', Georgia, serif;
   --font-script: 'WindSong', cursive;
@@ -885,8 +885,8 @@ body.hero-revealed .delay-4 { transition-delay: 0.85s; }
    9. 하단 웜 브론즈 배너 & 공유 버튼
    ========================================== */
 .footer-banner {
-  background-color: var(--accent);
-  color: #fdfcfb;
+  background-color: var(--white);
+/*   color: #fdfcfb; */
   text-align: center;
   padding: 54px 28px 40px;
 }
@@ -915,7 +915,7 @@ body.hero-revealed .delay-4 { transition-delay: 0.85s; }
 
 .btn-kakao {
   width: 100%;
-  background-color: var(--kakao-yellow);
+  background-color: #fce777;
   color: var(--kakao-text);
   border: none;
   padding: 14px 0;
@@ -928,14 +928,15 @@ body.hero-revealed .delay-4 { transition-delay: 0.85s; }
 
 .btn-url {
   width: 100%;
-  background-color: rgba(255, 255, 255, 0.16);
-  color: #fdfcfb;
+  background-color: var(--kakao-yellow);
+  color: var(--kakao-text);
   border: 0;
   padding: 13px 0;
   border-radius: 6px;
   font-family: var(--font-kr);
   font-size: 14px;
   cursor: pointer;
+   font-weight: 700;
 }
 
 /* ==========================================
@@ -945,7 +946,7 @@ body.hero-revealed .delay-4 { transition-delay: 0.85s; }
   position: fixed;
   inset: 0;
   z-index: 1500;
-  background-color: rgba(154, 146, 138, 0.85);
+  background-color: var(--bg-outer);
   backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);
   display: flex;
