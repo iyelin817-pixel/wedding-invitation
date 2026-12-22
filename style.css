@@ -368,9 +368,8 @@ body.hero-revealed .delay-4 { transition-delay: 0.85s; }
               filter 1.15s cubic-bezier(0.22, 1, 0.36, 1),
               transform 1.15s cubic-bezier(0.22, 1, 0.36, 1);
   will-change: opacity, filter, transform;
-  padding-bottom:0 !important;
 }
-
+.location-section {padding-bottom:0 !important;}
 .dissolve.visible {
   opacity: 1;
   filter: blur(0);
